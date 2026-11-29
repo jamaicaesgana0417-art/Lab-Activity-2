@@ -1,0 +1,18 @@
+package device;
+
+import contracts.Serviceable;
+
+public class Printer implements Serviceable {
+
+    @Override
+    public void service() {
+        System.out.println("Printer is ready to print.");
+    }
+} 
+    
+    
+    
+    
+    
+    
+   

@@ -1,3 +1,0 @@
-interface Serviceable{
-   void service();
-}

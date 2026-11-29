@@ -1,3 +1,6 @@
+package vehicle;
+import contracts.Serviceable;
+
 public class Truck extends Vehicle implements Serviceable {
     private double loadCapacity;
 
